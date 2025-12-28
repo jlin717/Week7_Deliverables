@@ -1,0 +1,14 @@
+C:\Users\Jessica L\Projects\Week7_Deliverables\bin\Debug\net10.0\Week7_Deliverables.exe
+C:\Users\Jessica L\Projects\Week7_Deliverables\bin\Debug\net10.0\Week7_Deliverables.deps.json
+C:\Users\Jessica L\Projects\Week7_Deliverables\bin\Debug\net10.0\Week7_Deliverables.runtimeconfig.json
+C:\Users\Jessica L\Projects\Week7_Deliverables\bin\Debug\net10.0\Week7_Deliverables.dll
+C:\Users\Jessica L\Projects\Week7_Deliverables\bin\Debug\net10.0\Week7_Deliverables.pdb
+C:\Users\Jessica L\Projects\Week7_Deliverables\obj\Debug\net10.0\Week7_Deliverables.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jessica L\Projects\Week7_Deliverables\obj\Debug\net10.0\Week7_Deliverables.AssemblyInfoInputs.cache
+C:\Users\Jessica L\Projects\Week7_Deliverables\obj\Debug\net10.0\Week7_Deliverables.AssemblyInfo.cs
+C:\Users\Jessica L\Projects\Week7_Deliverables\obj\Debug\net10.0\Week7_Deliverables.csproj.CoreCompileInputs.cache
+C:\Users\Jessica L\Projects\Week7_Deliverables\obj\Debug\net10.0\Week7_Deliverables.dll
+C:\Users\Jessica L\Projects\Week7_Deliverables\obj\Debug\net10.0\refint\Week7_Deliverables.dll
+C:\Users\Jessica L\Projects\Week7_Deliverables\obj\Debug\net10.0\Week7_Deliverables.pdb
+C:\Users\Jessica L\Projects\Week7_Deliverables\obj\Debug\net10.0\Week7_Deliverables.genruntimeconfig.cache
+C:\Users\Jessica L\Projects\Week7_Deliverables\obj\Debug\net10.0\ref\Week7_Deliverables.dll
