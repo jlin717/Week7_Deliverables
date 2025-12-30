@@ -2,9 +2,9 @@
 using System.IO.Pipelines;
 using System.Numerics;
 
-int num1 = 0;
-int den1 = 0;
-double result;
+decimal num1 = 0;
+decimal den1 = 0;
+decimal result;
 
 
 GetUserInput(1); //Get the numerator.
@@ -16,7 +16,7 @@ try
     result = num1 / den1;
     Console.WriteLine($"Result: {result}");
 }
-catch (DivideByZeroException ex)
+catch (DivideByZeroException)
 {
     Console.WriteLine("Error: Cannot divide by zero.");
 }
@@ -44,7 +44,7 @@ void GetUserInput(int numOrDen)
 
     bool validInput = false;
     string? userInput;
-    int inputInt;
+    decimal inputNumber;
     
     
 
@@ -68,10 +68,10 @@ void GetUserInput(int numOrDen)
 
 
 
-        if (int.TryParse(userInput, out inputInt))
+        if (decimal.TryParse(userInput, out inputNumber))
         {
-            if(numOrDen == 1) num1 = inputInt;
-            else if(numOrDen == 2) den1 = inputInt;
+            if(numOrDen == 1) num1 = inputNumber;
+            else if(numOrDen == 2) den1 = inputNumber;
             Console.WriteLine("Number input recieved.");
             validInput = true;
         }
